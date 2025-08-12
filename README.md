@@ -1,16 +1,14 @@
-## Hi there 👋
+<div id="header" align="left">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWNzZThpNHh1eTdia2h1M2dwdnN5dHpvM21xdXJ3NTVkb3Jwcm9ncSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VbnUQpnihPSIgIXuZv/giphy.gif" width="430"/>
+</div>
 
-<!--
-**Soffrire/Soffrire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, my name is German. At this time i'm Frontend Lead Developer in Russian company "Webest".
 
-Here are some ideas to get you started:
+My stack:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML5, CSS3, SVG
+- JavaScript, TypeScript
+- NodeJS 14+
+- Vue 3 (Options API + Composition API), Vue 2
+- Nuxt 3, Nuxt 4
+- React 14
