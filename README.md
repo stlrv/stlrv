@@ -11,4 +11,3 @@ My stack:
 - NodeJS 14+
 - Vue 3 (Options API + Composition API), Vue 2
 - Nuxt 3, Nuxt 4
-- React 14
