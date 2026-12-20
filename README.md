@@ -13,7 +13,7 @@ Previously worked as a Frontend Team Lead, combining hands-on development with m
 ---
 
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend
 
@@ -45,7 +45,7 @@ Previously worked as a Frontend Team Lead, combining hands-on development with m
 
 ---
 
-## 🚀 Selected projects
+## Selected projects
 
 ### [VDA — E-commerce Platform](https://webest.ru/cases/vda-super)
 
@@ -76,7 +76,7 @@ Provided technical oversight, reviewed code, coordinated frontend development, a
 ---
 
 
-## 📊 Engineering Activity
+## Engineering Activity
 
 Corporate GitLab activity over the past 12 months.
 
@@ -85,7 +85,7 @@ Corporate GitLab activity over the past 12 months.
 *Based on aggregated contribution data from a private GitLab instance.*
 
 
-## 👥 Beyond writing code
+## Beyond writing code
 
 I've also worked on the people and process side of engineering:
 
@@ -99,7 +99,7 @@ I prefer staying hands-on while contributing to the technical growth of a team.
 ---
 
 
-## 📫 Let's Connect
+## Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stlrv/)
 
