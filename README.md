@@ -80,7 +80,7 @@ Provided technical oversight, reviewed code, coordinated frontend development, a
 
 Corporate GitLab activity over the past 12 months.
 
-![Engineering activity]([assets/gitlab-work-activity.svg](https://gitlab.com/stlrv/stlrv/-/raw/main/assets/gitlab-work-activity.svg))
+![Engineering activity](https://gitlab.com/stlrv/stlrv/-/raw/main/assets/gitlab-work-activity.svg)
 
 *Based on aggregated contribution data from a private GitLab instance.*
 
